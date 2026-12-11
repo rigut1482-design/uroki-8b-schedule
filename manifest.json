@@ -1,0 +1,18 @@
+{
+  "name": "Уроки 8Б",
+  "short_name": "Уроки 8Б",
+  "description": "Расписание уроков, звонков, калькулятор оценок и ДЗ для 8Б класса",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#08131F",
+  "theme_color": "#08131F",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
